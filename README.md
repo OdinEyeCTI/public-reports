@@ -1,2 +1,2 @@
 # public-reports
-OdinEye CTI public threat reports
+OdinEye CTI public threat  reports
